@@ -1,0 +1,19 @@
+name: test
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  unittest:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m unittest discover -s tests -t . -v
+      - name: sample run
+        run: python -m recon --ledger tests/fixtures/ledger.csv --ledger-map maps/ledger.json --provider tests/fixtures/psp_a.csv --provider-map maps/psp_a.json --out out || test $? -eq 1

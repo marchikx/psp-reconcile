@@ -1,0 +1,1 @@
+{"delimiter": ";", "columns": {"ref": "Transaction ID", "date": "Datum", "amount": "Betrag", "currency": "Währung", "status": "Status", "fee": "Gebühr"}}

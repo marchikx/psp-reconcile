@@ -1,0 +1,1 @@
+{"columns": {"ref": "txn_id", "date": "settled", "amount": "gross", "status": "state", "fee": "fee"}, "currency": "USD"}
