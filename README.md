@@ -59,7 +59,7 @@ A new provider is a new map file, for example `maps/psp_a.json`:
 - a fixture provider export with one of every difference above, each found on the right reference, and the clean rows still matched despite formatting;
 - a second provider with quoted thousands separators, timestamps and no currency column;
 - the CLI writes the reports and exits 1;
-- 200,000 generated rows with 50 one-cent differences: exactly those 50 are found (about 25 s on a slow laptop).
+- 200,000 generated rows with 50 one-cent differences: exactly those 50 are found, in 3–4 s on the GitHub Actions runner.
 
 Do the tests bite? Breaking the code on purpose:
 
